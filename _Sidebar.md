@@ -1,6 +1,7 @@
-* Intel Compilers and Libraries
-* Quantum Espresso
-    * Basic Installation
-    * "Advanced" Installation 
+[Intel Compilers and Libraries](https://github.com/nnardoto/phD-UFES/wiki/Intel-Compilers-and-Libraries)
 
-* OpenMX
+[Quantum Espresso](https://github.com/nnardoto/phD-UFES/wiki/Quantum-Espresso)
+* Basic Installation
+* "Advanced" Installation 
+
+[OpenMX](https://github.com/nnardoto/phD-UFES/wiki/OpenMX)
