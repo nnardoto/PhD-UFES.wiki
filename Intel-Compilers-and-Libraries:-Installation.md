@@ -1,3 +1,0 @@
-# C Compiler
-
-# Fortran Compiler
