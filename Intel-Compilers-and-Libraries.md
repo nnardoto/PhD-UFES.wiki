@@ -1,4 +1,4 @@
-### Mainly Needed Packages
+### Main Packages
 * Fortran Compiler
 * C/C++ Compiler
 * MPI Library
