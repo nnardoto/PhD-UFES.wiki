@@ -1,5 +1,5 @@
 # The Propose of This Wiki
-The first steps on computational solid state physics can be hard for unfamiliarized people. Specially if they don't have experience with Unix-like systems and/or compilations process. In these cases, the initial configuration of packages and codes can be a high barrier. 
+The first steps on computational solid state physics can be hard for unfamiliarized people. Specially if they don't have experience with Unix-like systems and/or compilations process. In these cases, the initial configuration of packages and codes can be a high barrier. Here is only a little help.
 
 > ***This Wiki don't want to be a advanced guide for anyone, but, maybe can be useful for someone.***
 
