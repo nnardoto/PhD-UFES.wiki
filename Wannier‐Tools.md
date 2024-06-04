@@ -65,7 +65,7 @@ cmake -DCMAKE_Fortran_COMPILER=ifort
 make
 ```
 
-7. Check if libarpack.a was created 
+7. Check if `libarpack.a was created 
 ```
 ls libarpack.a
 ```
