@@ -8,7 +8,7 @@
 # Wannier-Tools Installation
 _***Make sure all packages are installed!***_
 
-1. Download the Wannier-Tools package. If is your first time here prefer a released version instead of pre-release version. At time of this tutorial the most newer release is [V2.7.0](https://github.com/quanshengwu/wannier_tools/releases)
+1. Download the Wannier-Tools package. If is your first time here prefer a released version instead of pre-release version. At time of this tutorial the newer release is [V2.7.0](https://github.com/quanshengwu/wannier_tools/releases)
 ```
 wget https://github.com/quanshengwu/wannier_tools/archive/refs/tags/v2.7.0.tar.gz
 ```
