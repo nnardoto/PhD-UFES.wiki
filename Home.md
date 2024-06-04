@@ -1,4 +1,10 @@
-## Instalation
+# The Propose of This Wiki
+The first steps on computational solid state physics can be hard for unfamiliarized people. Specially if they don't have experience with Unix-like systems and/or compilations process. In these cases, the initial configuration of packages and codes can be a high barrier. 
+
+> ***This Wiki don't want to be a advanced guide for anyone, but, maybe can be useful for someone.***
+
+
+## Instalations
 * [Intel Compilers and Libraries](https://github.com/nnardoto/phD-UFES/wiki/Intel-Compilers-and-Libraries)
 * [Quantum Espresso](https://github.com/nnardoto/phD-UFES/wiki/Quantum-Espresso)
 * [OpenMX](https://github.com/nnardoto/phD-UFES/wiki/OpenMX)
