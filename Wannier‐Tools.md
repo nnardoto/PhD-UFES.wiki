@@ -1,4 +1,4 @@
-# Packages and Compiler for easily  
+# Packages and Compiler for Easiest Way Install 
 * Cmake package
 * [Arpack-ng](https://github.com/opencollab/arpack-ng)
 * [Intel MKL Library](https://github.com/nnardoto/phD-UFES/wiki/Intel-Compilers-and-Libraries)
