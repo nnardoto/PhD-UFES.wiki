@@ -9,3 +9,6 @@ The first steps on computational solid state physics can be hard for unfamiliari
 * [Quantum Espresso](https://github.com/nnardoto/phD-UFES/wiki/Quantum-Espresso)
 * [OpenMX](https://github.com/nnardoto/phD-UFES/wiki/OpenMX)
 * [Wannnier-Tools](https://github.com/nnardoto/PhD-UFES/wiki/Wannier%E2%80%90Tools)
+
+## Tools
+* [Slurm - Ubuntu](https://github.com/nnardoto/phD-UFES/wiki/SlurmUbuntu)
